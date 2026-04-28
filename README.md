@@ -1,2 +1,7 @@
-# demo-odontologia-general
-Demo web para Odontología General — diseñada por eterlab.
+# Odontología General
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
